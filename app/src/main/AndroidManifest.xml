@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.leoleo.kopakash">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI" />
+
+    <application
+        android:name="com.leoleo.kopakash.app"
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:icon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        tools:ignore="GoogleAppIndexingWarning"
+        tools:targetApi="n">
+        <activity
+            android:name="com.leoleo.kopakash.PhonesDetailsActivity"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name="com.leoleo.kopakash.PhonesActivity"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name="com.leoleo.kopakash.MoreActivity"
+            android:theme="@style/AppThemeDashboard" />
+        <activity android:name="com.leoleo.kopakash.Provide3Activity" />
+        <activity android:name="com.leoleo.kopakash.activity_getstarted" />
+        <activity android:name="com.leoleo.kopakash.activity_acceptstart" />
+        <activity android:name="com.leoleo.kopakash.Provider2Activity" />
+        <activity android:name="com.leoleo.kopakash.Provide1Activity" />
+        <activity android:name="com.leoleo.kopakash.Eq_FormActivity" />
+        <activity android:name="com.leoleo.kopakash.ProvidersActivity" />
+        <activity android:name="com.leoleo.kopakash.StatusActivity" />
+        <activity android:name="com.leoleo.kopakash.CRB_InfoActivity" />
+        <activity android:name="com.leoleo.kopakash.activity_otpcode" />
+        <activity android:name="com.leoleo.kopakash.applyloans1" />
+        <activity android:name="com.leoleo.kopakash.applyloans2" />
+        <activity android:name="com.leoleo.kopakash.applyloans3" />
+        <activity android:name="com.leoleo.kopakash.applyloans4" />
+        <activity android:name="com.leoleo.kopakash.applyloans5" />
+        <activity android:name="com.leoleo.kopakash.applyloans6" />
+        <activity
+            android:name="com.leoleo.kopakash.Main2Activity"
+            android:label="@string/title_activity_main2"
+            android:theme="@style/AppThemeDashboard" />
+        <activity android:name="com.leoleo.kopakash.activity_applyloans" />
+        <activity android:name="com.leoleo.kopakash.activity_login" />
+        <activity android:name="com.leoleo.kopakash.activity_register" />
+        <activity android:name="com.leoleo.kopakash.till_mpesa" />
+        <activity android:name="com.leoleo.kopakash.firsttime" />
+        <activity android:name="com.leoleo.kopakash.id_activity" />
+        <activity android:name="com.leoleo.kopakash.loginreg" />
+        <activity android:name="com.leoleo.kopakash.MpesaActivity" />
+        <activity android:name="com.leoleo.kopakash.terms" />
+        <activity android:name="com.leoleo.kopakash.termscnds" />
+        <activity android:name="com.leoleo.kopakash.activity_rate" />
+        <activity
+            android:name="com.leoleo.kopakash.WelcomeActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.leoleo.kopakash.SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+        <meta-data
+            android:name="com.facebook.sdk.ApplicationId"
+            android:value="@string/facebook_app_id" />
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="@string/admobAppID" />
+        <meta-data
+            android:name="applovin.sdk.key"
+            android:value="@string/appSDK_applovin" />
+    </application>
+
+</manifest>

@@ -1,0 +1,214 @@
+{
+  "project_info": {
+    "project_number": "697394020365",
+    "firebase_url": "https://mkopa-fe657-default-rtdb.firebaseio.com",
+    "project_id": "mkopa-fe657",
+    "storage_bucket": "mkopa-fe657.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697394020365:android:441455fd7ad53670829544",
+        "android_client_info": {
+          "package_name": "com.kopesha.kopacredit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANO-HhxXZKdmzT1HLfkbSN1d-kBoa9OJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697394020365:android:232d0d8e1b988b5c829544",
+        "android_client_info": {
+          "package_name": "com.kopesha.mkopa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANO-HhxXZKdmzT1HLfkbSN1d-kBoa9OJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697394020365:android:59fc52769bfff474829544",
+        "android_client_info": {
+          "package_name": "com.kopeshakleo.kopacredit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANO-HhxXZKdmzT1HLfkbSN1d-kBoa9OJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697394020365:android:a7281568c9f81810829544",
+        "android_client_info": {
+          "package_name": "com.leoleo.kopacredit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANO-HhxXZKdmzT1HLfkbSN1d-kBoa9OJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697394020365:android:ca138369007b6252829544",
+        "android_client_info": {
+          "package_name": "com.leoleo.kopakash"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANO-HhxXZKdmzT1HLfkbSN1d-kBoa9OJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697394020365:android:5913f8fbb5d87562829544",
+        "android_client_info": {
+          "package_name": "com.worldloans.instantcredit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANO-HhxXZKdmzT1HLfkbSN1d-kBoa9OJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697394020365:android:08831825472ccddb829544",
+        "android_client_info": {
+          "package_name": "com.worldloans.talacredit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANO-HhxXZKdmzT1HLfkbSN1d-kBoa9OJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697394020365-ou3kbqimue5pphhedejfi8uaqlc9hpoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
